@@ -16,6 +16,7 @@ A free English discussion club in Tehran. Every Friday, one long table at Raya H
 
 ## Recent Friday sessions
 
+- [Reading Paintings](https://tehran-english-discussion.github.io/reading-paintings/)
 - [New Era, New Meanings](https://tehran-english-discussion.github.io/new-meanings/)
 - [The Paradox of Modern Life](https://tehran-english-discussion.github.io/faster-lives/)
 - [Commit or Quit?](https://tehran-english-discussion.github.io/commit-or-quit/)
